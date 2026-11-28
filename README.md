@@ -1,11 +1,11 @@
 # Spring–Mass Lab
 
-A dependency-free browser simulation of two weights connected by two identical springs above ground.
+A dependency-free browser simulation of a selectable vertical chain of identical masses and springs above ground.
 
 ## Run
 
 Open `index.html` in a modern browser. No build step or package install is required.
 
-Adjust the spring constant, either weight, and damping. Press **Release** to start from uncompressed springs, **Pause** to freeze the current motion, or **Reset** to return to the starting position.
+Choose 1–10 mass–spring stages, set the spring constant, weight per mass, and damping, then press **Release**. **Pause** freezes the current motion; **Reset** returns every spring to its uncompressed starting position.
 
-The simulation uses fixed time steps and semi-implicit Euler integration. Each step applies gravity and the spring forces to the masses, then updates their accelerations, velocities, and positions. Compression and force readings are taken from the simulated state.
+The simulation integrates Newton's equations over fixed time steps. It displays the gravitational potential energy relative to the initial position, kinetic energy, stored spring energy, and total mechanical energy. Damping dissipates mechanical energy.
