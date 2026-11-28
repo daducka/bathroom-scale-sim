@@ -1,26 +1,11 @@
-# Bathroom Scale Lab
+# Spring–Mass Lab
 
-A dependency-free, browser-based physics simulation for exploring stacked springs and bathroom-scale readings on compliant surfaces.
+A dependency-free browser simulation of two weights connected by two identical springs above ground.
 
-## Run it
+## Run
 
-Open `index.html` in a modern browser. No build step, package install, or sign-in is required.
+Open `index.html` in a modern browser. No build step or package install is required.
 
-## Models
+Adjust the spring constant, either weight, and damping. Press **Release** to start from uncompressed springs, **Pause** to freeze the current motion, or **Reset** to return to the starting position.
 
-### Stacked springs
-
-Two weights are connected by identical springs above rigid ground. The app integrates Newton's equations in fixed time steps with semi-implicit Euler integration. Damping can be adjusted to make the system settle or continue oscillating.
-
-At equilibrium, compare the simulated values with Hooke's law:
-
-- Upper spring force approaches the upper weight.
-- Lower spring force approaches the sum of both weights.
-
-### Bathroom scale
-
-The scale model contains a weighing platform, an internal scale spring, a scale base, and a compliant spring beneath the base to represent the floor or carpet. With no bypass contact, the internal scale spring supports the full load at equilibrium even when the floor support is soft; the scale base simply settles lower.
-
-The optional **Carpet also supports the weighing platform** control adds a separate parallel force path. That path can carry part of the weight around the scale spring and lower its reading. It demonstrates one possible bypass mechanism, not a claim that carpet alone always makes bathroom scales read low.
-
-Both models calculate spring forces, acceleration, velocity, and position over time. Equilibrium equations are for comparison, not used to place the masses.
+The simulation uses fixed time steps and semi-implicit Euler integration. Each step applies gravity and the spring forces to the masses, then updates their accelerations, velocities, and positions. Compression and force readings are taken from the simulated state.
